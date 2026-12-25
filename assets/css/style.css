@@ -391,7 +391,7 @@ footer {
     border-left-color: #ffffff;
   }
 
-  a, .article-link {
+  a, .article-link, .article-link-text {
     color: #58a6ff;
   }
 
