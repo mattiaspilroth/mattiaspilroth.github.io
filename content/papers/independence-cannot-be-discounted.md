@@ -65,7 +65,7 @@ The function is therefore not independent of the selected cause. It may still op
 
 ## What the arithmetic becomes
 
-The addition is a line, a further cause-consequence pair, not a correction:
+The shared-authority cause takes a line of its own, a separate cause-consequence pair, not a correction to the others:
 
 $$
 \begin{aligned}
@@ -75,13 +75,13 @@ F_{\mathrm{total}} &= F_{\mathrm{ordinary}} + F_{\mathrm{selected}}
 \end{aligned}
 $$
 
-The index $i$ in the first term runs over the initiating causes the study already contains, and $j$ over the layers credited against each of them, with the function entered at its assessed figure against causes it is independent of. The second term covers the shared-authority cause, on which the function is not credited, and $P_{\mathrm{surv}}$ runs only over the layers that survive that authority.
+The index $i$ in the first term runs over the initiating causes the study already contains, other than the shared-authority cause, and $j$ over the layers credited against each of them, with the function entered at its assessed figure against causes it is independent of. The second term covers the shared-authority cause, on which the function is not credited, and $P_{\mathrm{surv}}$ runs only over the layers that survive that authority.
 
 Consequence modifiers such as occupancy or ignition probability are omitted throughout for clarity. In an applied analysis they belong in the relevant line unless already embedded in the frequencies, and they need not take the same values on the ordinary and selected lines.
 
 An erroneous change made through the same authority is not this term, for the reason given in the scope. Where a single mistake both degrades the function and drives the process, the causal structure is the one described here, but the demand and the defeat are not selected together, and that case needs its own dependency treatment rather than this one.
 
-Where the criterion applies to the total, the condition on the new line is not that it fall below the tolerable frequency but that it be no greater than whatever the existing causes have left:
+Where the criterion applies to the total, the condition on the new line is not that it fall below the tolerable frequency but that it be no greater than whatever the ordinary causes have left:
 
 $$
 F_{\mathrm{selected}} \le f_T - F_{\mathrm{ordinary}}
@@ -131,7 +131,7 @@ What remains in $f_{\mathrm{sel}}$ is successful reach of the authority, deliber
 
 ## The bound on the selected line
 
-Five quantities are in play by this point. $f_T$ is the tolerable frequency for the consequence, $F_{\mathrm{ordinary}}$ the contribution from the causes the study already contains, $f_{\mathrm{sel}}$ the frequency of the malicious chain to the point of demand and defeat, $P_{\mathrm{surv}}$ the product of the $\mathrm{PFD}_{\mathrm{avg}}$ values of the layers whose required response the authority cannot prevent, bypass, reconfigure or disable, and $F_{\mathrm{selected}}$ the product of the last two.
+Five quantities are in play by this point. $f_T$ is the tolerable frequency for the consequence, $F_{\mathrm{ordinary}}$ the contribution from the causes the study contains other than the shared-authority cause, $f_{\mathrm{sel}}$ the frequency of the malicious chain to the point of demand and defeat, $P_{\mathrm{surv}}$ the product of the $\mathrm{PFD}_{\mathrm{avg}}$ values of the layers whose required response the authority cannot prevent, bypass, reconfigure or disable, and $F_{\mathrm{selected}}$ the product of the last two.
 
 Take a hazardous event whose consequence falls in a severity band for which the company has set a tolerable frequency of $10^{-5}$ per year, so $f_T$ is $10^{-5}$ per year. That figure is illustrative. The standard prescribes no universal tolerable frequency, and criteria differ between companies and between severity bands within a company.
 
@@ -155,7 +155,7 @@ With the relief device alone surviving, $10^{-5}$ divided by $10^{-1}$ gives $f_
 
 This is the treatment used below, because it is the more favourable of the two to retention. The alternative gives no more room, and often less.
 
-Where the criterion is instead applied to the summed frequency of the consequence across its initiating causes, the new line is assessed against what the existing causes have left:
+Where the criterion is instead applied to the summed frequency of the consequence across its initiating causes, the new line is assessed against what the ordinary causes have left:
 
 $$
 f_{\mathrm{sel}} \le \frac{f_T - F_{\mathrm{ordinary}}}{P_{\mathrm{surv}}}
